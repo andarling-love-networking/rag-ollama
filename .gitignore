@@ -1,0 +1,5 @@
+output_*.txt
+__pycache__/
+vector_store_rag/
+*.sqlite3
+static_datas/

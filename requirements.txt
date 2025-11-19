@@ -1,0 +1,10 @@
+ollama
+langchain-ollama
+langchain-chroma
+langchain-core
+langchain-docling
+langchain-text-splitters
+langchain-experimental
+docling
+pandas
+transformers
